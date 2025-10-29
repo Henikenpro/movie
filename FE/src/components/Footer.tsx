@@ -16,7 +16,7 @@ const Footer = () => {
     </p>
 
     {/* Liên hệ quảng cáo */}
-    <div className="mt-6 text-center border-t border-gray-700 pt-4">
+    {/* <div className="mt-6 text-center border-t border-gray-700 pt-4">
       <p>
         LHQC Telegram:{" "}
         <span
@@ -25,7 +25,7 @@ const Footer = () => {
           @conganxaxx
         </span>
       </p>
-    </div>
+    </div> */}
   </div>
 </footer>
 

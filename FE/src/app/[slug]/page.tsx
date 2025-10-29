@@ -153,7 +153,7 @@ const Slug = () => {
 
       <main className="text-white mt-16 w-full container mx-auto my-4 px-2">
       <div className="bg-gray-800 bg-opacity-60 p-4 rounded-lg mb-6">
-    <p className="text-sm sm:text-base">
+    <p className="text-sm sm:text-base font-bold">
       Nếu không thể xem phim hoặc web bị chặn, hãy sử dụng app VPN:{" "}
       <a
         href="https://1.1.1.1/"
@@ -162,7 +162,7 @@ const Slug = () => {
         className="text-blue-400 underline hover:text-blue-500"
       >
         1.1.1.1 (tải về)
-      </a>
+      </a>  
     </p>
   </div>
         <h1 className="my-8 text-xl font-semibold">{movie.name}</h1>
